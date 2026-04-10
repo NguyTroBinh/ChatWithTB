@@ -191,12 +191,12 @@ pip install -r requirements.txt
 Sao chép và chỉnh sửa file `.env`:
 ```bash
 # Các biến quan trọng cần cấu hình
-OLLAMA_CHAT_MODEL=llama3          # Model Ollama đang dùng
+OLLAMA_CHAT_MODEL=sorc/qwen3.5-claude-4.6-opus:4b          
 DENSE_MODEL_NAME=AITeamVN/Vietnamese_Embedding
+SPARSE_MODEL_NAME=prithivida/Splade_PP_en_v1
 QDRANT_URL=http://localhost:6333
 REDIS_HOST=localhost
 FALKORDB_HOST=localhost
-FALKORDB_PORT=6380
 ```
 
 ### Chạy
