@@ -1,0 +1,33 @@
+# LLM & Agent
+langchain
+langchain-core
+langchain-ollama
+langchain-community
+langchain-experimental
+langchain-text-splitters
+
+# Embedding
+sentence-transformers
+transformers
+sentencepiece
+torch
+
+# Reranking
+tiktoken
+
+# Vector DB
+qdrant-client
+
+# Graph DB
+falkordb
+
+# Short-term memory
+redis
+
+# OCR
+pypdfium2
+
+# Utils
+python-dotenv
+flask
+requests
